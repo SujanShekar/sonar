@@ -2,7 +2,8 @@
 pipeline {
     agent any
     tools {
-        maven 'Maven3' // Must match the exact name you entered in Jenkins Tools
+        maven 'Maven3' 
+        jdk 'JDK17'// Must match the exact name you entered in Jenkins Tools
     }
     stages {
 
