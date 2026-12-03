@@ -25,10 +25,7 @@ public class Calculator {
     public static void main(String[] args) {
         Calculator calculator = new Calculator();
 		int x=10/0;
-		int q=10;
-		if(q==q){
-			x=0;
-		}
+		int q=x+1;
 
         System.out.println("Simple Calculator");
         System.out.println("Addition: " + calculator.add(10, 5));
